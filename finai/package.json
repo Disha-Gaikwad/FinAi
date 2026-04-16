@@ -1,0 +1,16 @@
+{
+  "name": "finai",
+  "version": "1.0.0",
+  "description": "FinAi - AI-powered personal finance app for students",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev": "concurrently -n \"backend,frontend\" -c \"yellow,cyan\" \"npm run dev --prefix backend\" \"npm start --prefix frontend\"",
+    "start:backend": "npm start --prefix backend",
+    "start:frontend": "npm start --prefix frontend",
+    "seed": "npm run seed --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
