@@ -6,54 +6,59 @@ An AI-powered full-stack personal finance management application that helps user
 
 ✨ Features :
 1. 🔐 User Authentication
-Secure user registration and login
-JWT-based authentication
-Protected routes
+(i) Secure user registration and login
+(ii) JWT-based authentication
+(iii) Protected routes
 
 2. 💰 Expense Management
-Add expenses
-Edit expenses
-Delete expenses
-View transaction history
+(i) Add expenses
+(ii) Edit expenses
+(iii) Delete expenses
+(iv) View transaction history
 
 3. 📈 Dashboard
-Expense summary
-Monthly spending overview
-Budget utilization
-Category-wise expense charts
-Financial statistics
+(i) Expense summary
+(ii) Monthly spending overview
+(iii) Budget utilization
+(iv) Category-wise expense charts
+(v) Financial statistics
 
 4. 🎯 Savings Goals
-Create savings goals
-Track progress
-Budget monitoring
+(i) Create savings goals
+(ii) Track progress
+(iii) Budget monitoring
 
 5. 🤖 AI Financial Assistant
-AI-powered finance assistant
-Personalized financial guidance
-Spending insights
-Budget recommendations
+(i) AI-powered finance assistant
+(ii) Personalized financial guidance
+(iii) Spending insights
+(iv) Budget recommendations
 
 6. 📊 Smart Analytics
-Spending trends
-Expense categorization
-Financial summaries
-Budget analysis
+(i) Spending trends
+(ii) Expense categorization
+(iii) Financial summaries
+(iv) Budget analysis
 
 7. 📱 Responsive Design
-Mobile friendly
-Tablet compatible
-Desktop optimized
+(i) Mobile friendly
+(ii) Tablet compatible
+(iii) Desktop optimized
 
 🛠 Tech Stack
 1. Frontend
+
 React.js
+
 React Router
+
 Axios
+
 Chart.js
 
-2. Backend
+3. Backend
 Node.js
+
 Express.js
 MongoDB
 Mongoose
@@ -63,7 +68,7 @@ Helmet
 Morgan
 Express Rate Limit
 
-3. Deployment
+5. Deployment
 Frontend → Vercel
 Backend → Render
 Database → MongoDB Atlas
