@@ -1,102 +1,164 @@
-📊 FinAI – AI Powered Personal Finance Manager
+# 💰 FinAI – AI Powered Personal Finance Manager
+---
 
-An AI-powered full-stack personal finance management application that helps users track expenses, manage budgets, analyze spending habits, and receive intelligent financial insights.
+## 🌐 Live Demo
 
-🌐 Live Demo : https://finai-frontend-three.vercel.app/
+🔗 **https://finai-frontend-three.vercel.app**
 
-✨ Features :
-1. 🔐 User Authentication
-(i) Secure user registration and login
-(ii) JWT-based authentication
-(iii) Protected routes
+## 💻 GitHub Repository
 
-2. 💰 Expense Management
-(i) Add expenses
-(ii) Edit expenses
-(iii) Delete expenses
-(iv) View transaction history
+🔗 **https://github.com/Disha-Gaikwad/FinAi**
 
-3. 📈 Dashboard
-(i) Expense summary
-(ii) Monthly spending overview
-(iii) Budget utilization
-(iv) Category-wise expense charts
-(v) Financial statistics
+---
 
-4. 🎯 Savings Goals
-(i) Create savings goals
-(ii) Track progress
-(iii) Budget monitoring
+# 📖 About
 
-5. 🤖 AI Financial Assistant
-(i) AI-powered finance assistant
-(ii) Personalized financial guidance
-(iii) Spending insights
-(iv) Budget recommendations
+FinAI is a full-stack AI-powered personal finance management system that enables users to securely manage their finances through expense tracking, budgeting, financial analytics, savings goals, and AI-driven financial assistance.
 
-6. 📊 Smart Analytics
-(i) Spending trends
-(ii) Expense categorization
-(iii) Financial summaries
-(iv) Budget analysis
+The application focuses on helping users understand spending habits while maintaining a clean, responsive, and secure user experience.
 
-7. 📱 Responsive Design
-(i) Mobile friendly
-(ii) Tablet compatible
-(iii) Desktop optimized
+---
 
-🛠 Tech Stack
-1. Frontend
+# ✨ Features
 
-React.js
+### 🔐 Authentication
 
-React Router
+- User Registration
+- Secure Login
+- JWT Authentication
+- Protected Routes
+- Persistent Login Sessions
 
-Axios
+### 💰 Expense Management
 
-Chart.js
+- Add Expenses
+- Edit Expenses
+- Delete Expenses
+- Expense Categories
+- Transaction History
 
-3. Backend
-Node.js
+### 📊 Dashboard
 
-Express.js
-MongoDB
-Mongoose
-JWT Authentication
-Express Validator
-Helmet
-Morgan
-Express Rate Limit
+- Expense Overview
+- Monthly Summary
+- Category Wise Charts
+- Budget Utilization
+- Financial Statistics
 
-5. Deployment
-Frontend → Vercel
-Backend → Render
-Database → MongoDB Atlas
+### 🎯 Savings Goals
 
-🚀 Installation
-Clone Repository
+- Create Savings Goals
+- Track Goal Progress
+- Budget Monitoring
+
+### 🤖 AI Features
+
+- AI Financial Assistant
+- Personalized Suggestions
+- Smart Spending Insights
+- Budget Recommendations
+
+### 📱 Responsive Design
+
+- Desktop Friendly
+- Tablet Friendly
+- Mobile Friendly
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- React.js
+- React Router
+- Axios
+- Chart.js
+
+## Backend
+
+- Node.js
+- Express.js
+- MongoDB Atlas
+- Mongoose
+- JWT Authentication
+- Express Validator
+- Helmet
+- Morgan
+- Express Rate Limit
+
+## Deployment
+
+- Vercel
+- Render
+- MongoDB Atlas
+
+---
+
+# 🚀 Installation
+
+## Clone Repository
+
+```bash
 git clone https://github.com/Disha-Gaikwad/FinAi.git
+```
 
-Backend
+## Backend
+
+```bash
 cd backend
 npm install
-npm run dev
+npm start
+```
 
-Frontend
+## Frontend
+
+```bash
 cd frontend
 npm install
 npm start
+```
 
-🔒 Security Features
-JWT Authentication
-Password Hashing
-Protected API Routes
-Rate Limiting
-Helmet Security Headers
-Input Validation
-CORS Protection
+---
 
-📸 Screenshots
+# 🔑 Environment Variables
+
+### Backend (.env)
+
+```env
+PORT=
+
+MONGODB_URI=
+
+JWT_SECRET=
+
+JWT_EXPIRE=
+
+FRONTEND_URL=
+```
+
+### Frontend (.env)
+
+```env
+REACT_APP_API_URL=
+```
+
+---
+
+# 🔒 Security Features
+
+- JWT Authentication
+- Password Encryption
+- Protected API Routes
+- Rate Limiting
+- Helmet Security
+- Input Validation
+- CORS Protection
+
+---
+
+# 📸 Screenshots
+
 <img width="1857" height="915" alt="Screenshot 2026-07-24 173145" src="https://github.com/user-attachments/assets/bceddffc-aaec-463a-939e-c59942905fd3" />
 <img width="1856" height="918" alt="Screenshot 2026-07-24 173129" src="https://github.com/user-attachments/assets/5a1c9ceb-7a2c-4d6e-898e-8bcde0048c2c" />
 <img width="1855" height="910" alt="Screenshot 2026-07-24 173111" src="https://github.com/user-attachments/assets/36867d99-f33b-45e1-b4ee-c893225af16c" />
@@ -105,6 +167,15 @@ CORS Protection
 <img width="1853" height="912" alt="Screenshot 2026-07-24 172705" src="https://github.com/user-attachments/assets/b3c96e08-ff4f-41fa-a9fd-56cb67f3989f" />
 
 
-👩‍💻 Author : Disha Gaikwad
-GitHub:
-https://github.com/Disha-Gaikwad
+---
+
+# 👩‍💻 Author
+
+**Disha Gaikwad**
+
+GitHub: https://github.com/Disha-Gaikwad
+
+---
+
+## ⭐ If you like this project
+Please consider giving it a ⭐ on GitHub.
