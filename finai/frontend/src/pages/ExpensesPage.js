@@ -16,7 +16,7 @@ export default function ExpensesPage() {
   const [showAdd, setShowAdd] = useState(false);
   const [showSMS, setShowSMS] = useState(false);
   const [filter, setFilter] = useState({ ...getCurrentMonthYear(), category: '', type: '' });
-  const [stats, setStats] = useState([]);
+  const [, setStats] = useState([]);
 
   const load = useCallback(async () => {
     setLoading(true);
