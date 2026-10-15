@@ -84,18 +84,20 @@ app.use('*', (req, res) => {
 });
 
 // DB Connection
+
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`🚀 FinAi server running on port ${PORT}`);
+});
+
 mongoose
   .connect(process.env.MONGODB_URI)
   .then(() => {
-    console.log('✅ MongoDB connected');
-    const PORT = process.env.PORT || 5000;
-    app.listen(PORT, () => {
-      console.log(`🚀 FinAi server running on port ${PORT}`);
-    });
+    console.log("✅ MongoDB connected");
   })
   .catch((err) => {
-    console.error('❌ MongoDB connection error:', err);
-    process.exit(1);
+    console.error("❌ MongoDB connection error:", err.message);
   });
 
 module.exports = app;
